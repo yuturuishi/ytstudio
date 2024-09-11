@@ -8,11 +8,11 @@
 | python     | 3.8             |
 | 依赖库      | requirements_cp38-2.0.0b0.txt |
 
-# 特别注意！！！
+### 特别注意
 * 通过yolo5或yolo8官方框架训练的pt模型转换为onnx格式后，如果想进一步转换为rknn，在rk设备上使用，大概率会出错的，具体出错原因可以参考下面的文档
 * 有关yolo5模型的转换说明：https://github.com/airockchip/yolov5/blob/master/README_rkopt.md
 * 有关yolo8模型的转换说明: https://github.com/airockchip/ultralytics_yolov8/blob/main/RKOPT_README.zh-CN.md
-* 强烈推荐使用rk版yolo5训练模型并转换为rknn，使用文档：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
+* 强烈推荐使用rk版yolo5，单独训练rk版yolo5模型并转换为rknn，训练转换文档：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
 
 ### x86/linux 安装环境
 ~~~

@@ -1,0 +1,15 @@
+﻿# clion
+.idea/
+
+# vs
+.vs
+
+venv/*
+runs/*
+
+docs/*
+
+log/*
+logs/*
+
+__pycache__

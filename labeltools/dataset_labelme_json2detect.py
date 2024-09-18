@@ -145,8 +145,8 @@ if __name__ == '__main__':
     print("__main__")
 
     handle(
-        labelme_dir="E:\\project\\bxc\\gitee\\BXC_AutoML\\docs\\data\\knife-cudgel01",
-        detect_dir="E:\\project\\bxc\\gitee\\BXC_AutoML\\docs\\data\\knife-cudgel01_yolo111\\train"
+        labelme_dir="E:\\data\\cocos_person_bicycle",
+        detect_dir="E:\\data\\cocos_person_bicycle_detect\\train"
     )
     
     

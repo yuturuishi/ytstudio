@@ -8,3 +8,4 @@ logs
 *.log
 venv/*
 models/*
+yolov8n.onnx

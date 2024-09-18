@@ -148,12 +148,10 @@ def handle_by_yolo8(model_path, image_dir, output_dir):
 if __name__ == '__main__':
     is_play = True
 
-    filter_class_names = ["bicycle"]
+    filter_class_names = ["person","bicycle"]
     save_class_names = ["person","bicycle"]
 
-    # handle_by_yolo8(model_path="models/yolov8s.pt",
-    #                 image_dir="E:\\data\\cocos",
-    #                 output_dir="E:\\data\\cocos_person")
     handle_by_yolo8(model_path="models/yolov8s.pt",
-                    image_dir="/data/tmp/cocos/train2017",
-                    output_dir="/data/tmp/cocos/train2017_person_bicycle")
+                    image_dir="E:\\data\\cocos",
+                    output_dir="E:\\data\\cocos_person_bicycle")
+

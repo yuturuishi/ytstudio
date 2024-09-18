@@ -52,15 +52,15 @@ yolo detect train model=yolov8n.pt data=/datasets/data.yaml batch=64 epochs=5 im
 yolo detect predict model=runs/train/best.pt source=test.jpg
 
 //将pt模型转换为onnx格式模型
-//依赖库：pip install onnxruntime==1.9.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+//依赖库：pip install onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
 yolo export model=best.pt format=onnx
 
 //将pt模型转换为openvino格式模型
-//依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.9.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+//依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
 yolo export model=best.pt format=openvino
 
 //将pt模型转换为C++版本Torch推理的模型
-yolo export model=yolov8n.pt format=torchscript
+yolo export model=best.pt format=torchscript
 
 ~~~
 #### mo命令将pt模型转换为openvino模型
@@ -68,17 +68,17 @@ yolo export model=yolov8n.pt format=torchscript
 * mo参考文档 https://blog.csdn.net/qq_44632658/article/details/131270531
 ~~~
 //安装mo命令行，将onnx转换为openvino模型
-//依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.9.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
-yolo export model=best.pt format=onnx
-mo --input_model best.onnx  --output_dir best_openvino_model
+//依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+yolo export model=yolov8n.pt format=onnx
+mo --input_model yolov8n.onnx  --output_dir yolov8n_openvino_model
 ~~~
 
 #### trtexec命令将pt模型转换为tensorrt模型
 ~~~
-yolo export model=best.pt format=onnx
+yolo export model=yolov8n.pt format=onnx
 
 //将onnx模型转换为tensorrt格式模型
-trtexec --onnx=best.onnx --saveEngine=best.fp16.engine --fp16
+trtexec --onnx=yolov8n.onnx --saveEngine=yolov8n.fp16.engine --fp16
 
 ~~~
 

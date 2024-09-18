@@ -69,8 +69,8 @@ def handle(src_detect_dir, dst_detect_dir, freq=5):
 if __name__ == '__main__':
     # 将训练样本按照指定频率拆分一部分到测试样本
     handle(
-        src_detect_dir="E:\\data\\cocos_person_bicycle_detect\\train",
-        dst_detect_dir="E:\\data\\cocos_person_bicycle_detect\\valid",
+        src_detect_dir="E:\\data\\20240918cocos_bicycle_detect\\train",
+        dst_detect_dir="E:\\data\\20240918cocos_bicycle_detect\\valid",
         freq=6
     )
     # handle(

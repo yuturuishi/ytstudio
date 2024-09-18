@@ -5,9 +5,10 @@ import shutil
 
 g_label2index = {
     "person": 0,
-    "gun": 1,
-    "dao": 2,
-    "baipai": 3
+    "bicycle": 1,
+    # "gun": 1,
+    # "dao": 2,
+    # "baipai": 3
 }
 
 print("g_label2index:", len(g_label2index), g_label2index)
@@ -145,8 +146,8 @@ if __name__ == '__main__':
     print("__main__")
 
     handle(
-        labelme_dir="E:\\data\\cocos_person_bicycle",
-        detect_dir="E:\\data\\cocos_person_bicycle_detect\\train"
+        labelme_dir="E:\\data\\20240918cocos_bicycle",
+        detect_dir="E:\\data\\20240918cocos_bicycle_detect\\train"
     )
     
     

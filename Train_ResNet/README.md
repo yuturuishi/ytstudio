@@ -15,7 +15,7 @@
 | python     | 3.8+             |
 | 依赖库      | requirements.txt |
 
-### 首先安装Python，推荐安装安装Python3.10或者之后的版本
+### 首先安装Python，推荐安装Python3.10
 * [python官网下载地址](https://www.python.org/getit/)
 * [python网盘下载地址](https://pan.quark.cn/s/72df133d1343)
 
@@ -52,12 +52,15 @@ python test.py --test-dir ../data/test --checkpoint ./checkpoint/model.pth --dev
 python test.py --test-dir ./data/test --checkpoint ./checkpoint/model.pth
 
 //将pt模型转换为onnx格式的模型（gpu版本）
+//依赖库：pip install onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
 python export2onnx.py --pt ./checkpoint/model.pt --onnx ./checkpoint/model.onnx --device cuda
 
 //将pt模型转换为onnx格式的模型（cpu版本）
+//依赖库：pip install onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
 python export2onnx.py --pt ./checkpoint/model.pt --onnx ./checkpoint/model.onnx
 
 //将onnx模型转换为openvino格式的模型
+//依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
 mo --input_model ./checkpoint/model.onnx  --output_dir ./checkpoint/model_openvino_model
 mo --input_model ./checkpoint/model.onnx  --output_dir ./checkpoint/model_openvino_model --input_shape [1..64,3,224,224]
 
@@ -107,6 +110,23 @@ python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 //在虚拟环境中安装依赖库
 python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+~~~
+
+
+### pytorch常见内置网络
+
+~~~
+
+import torchvision
+
+from torchvision.models.resnet import ResNet
+from torchvision.models.resnet import ResNet34_Weights
+from torchvision.models.resnet import ResNet18_Weights
+
+from torchvision.models.vgg import VGG
+from torchvision.models.vgg import VGG11_Weights
+
 
 ~~~
 

@@ -122,7 +122,7 @@ def train_epoch(model, criterion, optimizer, train_loader, epoch, val_loader, cl
 
 
 def run():
-    logger.info("Train_ResNet50 开始训练")
+    logger.info("Train_ResNet 开始训练")
     logger.info(args)
 
     normalize = transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
@@ -240,11 +240,11 @@ def run():
         )
         lr_scheduler.step()  # 周期学习率衰减
 
-    logger.info("Train_ResNet50 训练结束")
+    logger.info("Train_ResNet 训练结束")
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description='PyTorch Train_ResNet50 Train')
+    parser = argparse.ArgumentParser(description='Train_ResNet Train')
     parser.add_argument('--data-dir', default='dataset', help='dataset')
     parser.add_argument('--device', default="cpu", help='device')
     parser.add_argument('-b', '--batch-size', default=64, type=int)

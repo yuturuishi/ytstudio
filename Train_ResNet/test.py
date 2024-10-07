@@ -12,7 +12,7 @@ logger = CreateLogger(logDir="log",prefix="test",is_show_console=True)
 MODEL_NAME = "resnet50"
 
 def run():
-    logger.info("Train_ResNet50 开始测试")
+    logger.info("Train_ResNet 开始测试")
     logger.info(args)
 
     normalize = transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
@@ -65,7 +65,7 @@ def run():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description='PyTorch Train_ResNet50 Test')
+    parser = argparse.ArgumentParser(description='Train_ResNet Test')
     parser.add_argument('--test-dir', default='dataset/test', help='dataset')
     parser.add_argument('--device', default="cpu", help='device')
     parser.add_argument('--checkpoint', default='./checkpoint/checkpoint.pth', help='checkpoint')

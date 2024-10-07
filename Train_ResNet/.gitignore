@@ -7,7 +7,6 @@ log
 logs
 *.log
 venv/*
-c6/
 
 __pycache__
 models/*

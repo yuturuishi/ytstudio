@@ -50,7 +50,7 @@ if __name__ == '__main__':
     #     freq=5
     # )
     handle(
-        src_classify_dir="E:\\ai\\datasets\\bxc_classify_sample_violence0807\\train",
-        dst_classify_dir="E:\\ai\\datasets\\bxc_classify_sample_violence0807\\val",
-        freq=10
+        src_classify_dir="E:\\project\\custom\\20240930w_xo-700\\0923\\num\\train",
+        dst_classify_dir="E:\\project\\custom\\20240930w_xo-700\\0923\\num\\val",
+        freq=5
     )

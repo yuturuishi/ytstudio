@@ -1,4 +1,4 @@
-### 算法训练框架 BXC_AutoML
+### BXC_AutoML
 * 作者：北小菜 
 * 官网：http://www.beixiaocai.com
 * 邮箱：bilibili_bxc@126.com
@@ -24,8 +24,9 @@
 
 ### 相关工具
 * [视频分割图片工具 hs](https://gitee.com/Vanishi/BXC_hs)
+* [图片样本下载工具 DownloadImage](https://gitee.com/Vanishi/BXC_DownloadImage)
 * [图片标注样本工具 labelme](https://pan.quark.cn/s/e255a8c4dd2e)
-* [视频行为分析系统v4](https://gitee.com/Vanishi/BXC_VideoAnalyzer_v4)
+* [xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
 #### 2024/9/11 

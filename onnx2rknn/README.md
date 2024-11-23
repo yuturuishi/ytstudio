@@ -29,7 +29,7 @@ source venv/bin/activate
 python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 //安装依赖环境（第一步）特别注意：非常不建议使用代理，如 -i https://pypi.tuna.tsinghua.edu.cn/simple
-python -m pip install --retries 60  -r requirements_cp38-2.0.0b0.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+python -m pip install --retries 60  -r requirements_cp38-2.0.0b0.txt
 
 //安装依赖环境（第二步）
 pip install  rknn_toolkit2-2.0.0b0+9bab5682-cp38-cp38-linux_x86_64.whl

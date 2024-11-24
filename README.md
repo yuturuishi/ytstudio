@@ -24,7 +24,6 @@
 * [训练第2讲，介绍收集样本/labelme标注样本/自动将标注的样本转换为yolo格式的训练数据集](https://www.bilibili.com/video/BV1cBHYekESt)
 * [训练第3讲，介绍训练模型](https://www.bilibili.com/video/BV17WtjezEoQ)
 
-
 ### 相关工具
 * [视频分割图片工具 hs](https://gitee.com/Vanishi/BXC_hs)
 * [互联网图片样本下载工具 DownloadImage](https://gitee.com/Vanishi/BXC_DownloadImage)
@@ -33,7 +32,7 @@
 
 ### 更新记录
 #### 2024/11/24 
-* 新增适合瑞芯微设备的yolo8模型训练框架Train_rk_yolo8
+* 新增适用于瑞芯微设备的yolo8模型训练框架Train_rk_yolo8
 * 优化Train_rk_yolo5的使用说明
 * 优化onnx2rknn的使用说明
 
@@ -47,4 +46,4 @@
 #### 2024/7/30
 * 新增基于cnn+lstm网络结构的视频分类算法训练框架，Train_CnnLstm
 #### 2024/4/27 
-* 首次上传项目
+* 首次上传

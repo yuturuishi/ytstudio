@@ -9,7 +9,7 @@
 | 依赖库      | requirements_cp38-2.0.0b0.txt |
 
 ### 如何训练支持瑞芯微设备的模型
-* 特别注意：如果yolo5或yolo8官方代码训练的pt模型转换onnx模型，是无法用于转换rknn模型的，即使能转换，rk设备也无法正常使用
+* 特别注意：如使使用yolo5或yolo8官方方式，将pt模型转换为onnx模型，是无法用于转换rknn模型的，即使能转换，瑞芯微设备也无法正常使用
 
 * 训练rk版yolo5模型请参考：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
 * 训练rk版yolo8模型请参考：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo8

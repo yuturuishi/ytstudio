@@ -9,8 +9,6 @@
 * github开源地址：https://github.com/beixiaocai/BXC_AutoML
 
 ### 介绍
-* 算法训练框架 BXC_AutoML，支持图片检测算法框架，图片分类算法框架，视频分类算法框架
-- 模块介绍
 * Train_yolo8: yolo8官方训练框架
 * Train_rk_yolo5: 适用于瑞芯微设备的yolo5模型训练框架
 * Train_rk_yolo8: 适用于瑞芯微设备的yolo8模型训练框架

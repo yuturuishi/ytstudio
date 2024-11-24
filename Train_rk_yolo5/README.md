@@ -15,69 +15,69 @@
 | python     | 3.8+             |
 | 依赖库      | requirements.txt |
 
-### 安装
+### 特别特别注意！！！
+* 请不要从yolo5的github官方仓库下载代码！！！
+* 本模块的代码来自于 https://github.com/airockchip/yolov5
+* https://github.com/airockchip/yolov5 的代码来自于 https://github.com/ultralytics/yolov5 
+
+### 虚拟环境安装依赖库
 
 ~~~
 
-//下载rk-yolo5官方仓库
-https://github.com/ultralytics/yolov5
-
-//下载安装
-下载后解压放在根目录下/data目录下
-
-//进入到yolo5的训练环境
-cd /data/yolo5
-
 //创建虚拟环境
-python3 -m venv venv_yolo5
+python -m venv venv
 
-//激活训练环境
-source venv_yolo5/bin/activate
+//windows系统激活虚拟环境
+venv\Scripts\activate
+
+//linux系统激活虚拟环境
+source venv/bin/activate
 
 //安装依赖
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-//安装cuda-pytorch
+//（如果电脑有英伟达显卡，并且安装了显卡驱动，可以安装cuda版pytorch用于训练加速）
 pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https://download.pytorch.org/whl/cu121
 
 ~~~
 
 
-### 训练
+### 训练模型
 ~~~
 
 //开启训练
-python train.py  --weights yolov5n.pt --data /data/datasets/smoke_group/data.yaml --epochs 10  --batch-size 64 --device 0
+python train.py  --weights yolov5n.pt --data /data/smoke/data.yaml --epochs 10  --batch-size 64 --device 0
 
-//测试模型
+请注意：/data/smoke/data.yaml就是对应样本数据
+
+//测试模型示例1
 python detect.py  --weights=yolov5n.pt --source=bus.jpg  --device=cpu
-python detect.py  --weights=/data/rk/yolov5-master/runs/train/exp3/weights/best.pt --source=bus.jpg  --device=cpu
 
-
-
-~~~
-
-### pt->onnx
+//测试模型示例2
+python detect.py  --weights=/data/runs/train/exp/weights/best.pt --source=bus.jpg  --device=cpu
 
 ~~~
 
-//pt转换为rk设备支持的onnx
-//依赖库：pip install onnxruntime==1.9.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+### 模型转换：pt模型->onnx模型
+
+~~~
+
+//windows系统安装依赖库（建议python3.10，其他python的依赖库版本可能会有所不同，也可以根据报错自行修改版本）：
+pip install onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+//linux系统依赖库（建议python3.8，其他python的依赖库版本可能会有所不同，也可以根据报错自行修改版本）：
+pip install onnxruntime==1.16.3 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+//重要的一步，将rk版yolo5训练的pt模型转换为rk设备支持的onnx模型
 python export.py --rknpu --weight yolov5n.pt
 
 ~~~
 
 
-### onnx->rknn
+### 模型转换：onnx模型->rknn模型
 
 ~~~
+//将rk设备支持的onnx转换为rknn模型（参考文档）
 https://gitee.com/Vanishi/BXC_AutoML/tree/master/onnx2rknn
-
-~~~
-
-### 测试转换的rknn模型是否正常
-
-~~~
-https://beixiaocai.yuque.com/org-wiki-beixiaocai-vo72oa/xcms/gvs3d1p2yx1iufyd
 
 ~~~

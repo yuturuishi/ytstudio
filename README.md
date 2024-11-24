@@ -12,23 +12,31 @@
 * 算法训练框架 BXC_AutoML，支持图片检测算法框架，图片分类算法框架，视频分类算法框架
 - 模块介绍
 * Train_yolo8: yolo8官方训练框架
-* Train_rk_yolo5: 瑞芯微基于yolo5官方修改后的训练框架，适合但不限于rk3588等设备使用
+* Train_rk_yolo5: 适用于瑞芯微设备的yolo5模型训练框架
+* Train_rk_yolo8: 适用于瑞芯微设备的yolo8模型训练框架
+* onnx2rknn: 适用于瑞芯微设备的onnx模型转换为rknn模型工具
 * Train_ResNet: 基于resnet的图片分类算法训练框架
 * Train_CnnLstm: 基于cnn+lstm的视频分类算法训练框架
 * labeltools: 样本转换脚本
 
-### 视频教程
-* [视觉模型训练第1讲，介绍算法训练工具，支持ResNet50/ResNet101/Yolo8/Yolo5/DeepSort](https://www.bilibili.com/video/BV1Em421s7ep)
-* [视觉模型训练第2讲，收集样本/labelme标注样本/自动将标注的样本转换为yolo格式的训练数据集](https://www.bilibili.com/video/BV1cBHYekESt)
+### 相关视频教程
+* [训练第1讲，介绍算法训练工具](https://www.bilibili.com/video/BV1Em421s7ep)
+* [训练第2讲，介绍收集样本/labelme标注样本/自动将标注的样本转换为yolo格式的训练数据集](https://www.bilibili.com/video/BV1cBHYekESt)
+* [训练第3讲，介绍训练模型](https://www.bilibili.com/video/BV17WtjezEoQ)
 
 
 ### 相关工具
 * [视频分割图片工具 hs](https://gitee.com/Vanishi/BXC_hs)
-* [图片样本下载工具 DownloadImage](https://gitee.com/Vanishi/BXC_DownloadImage)
+* [互联网图片样本下载工具 DownloadImage](https://gitee.com/Vanishi/BXC_DownloadImage)
 * [图片标注样本工具 labelme](https://pan.quark.cn/s/e255a8c4dd2e)
 * [xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2024/11/24 
+* 新增适合瑞芯微设备的yolo8模型训练框架Train_rk_yolo8
+* 优化Train_rk_yolo5的使用说明
+* 优化onnx2rknn的使用说明
+
 #### 2024/9/11 
 * 解决Train_yolo8将pt转onnx时错误问题，原因是onnx库的版本问题，在Train_yolo8/README.md文档已经设置了具体的版本
 #### 2024/8/31 

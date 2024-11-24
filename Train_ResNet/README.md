@@ -114,7 +114,7 @@ python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/s
 ~~~
 
 
-### pytorch常见内置网络
+### pytorch常见内置网络结构
 
 ~~~
 

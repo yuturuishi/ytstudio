@@ -8,16 +8,18 @@
 | python     | 3.8             |
 | 依赖库      | requirements_cp38-2.0.0b0.txt |
 
-### 特别注意
-* 通过yolo5或yolo8官方框架训练的pt模型转换为onnx格式后，如果想进一步转换为rknn，在rk设备上使用，大概率会出错的，具体出错原因可以参考下面的文档
-* 有关yolo5模型的转换说明：https://github.com/airockchip/yolov5/blob/master/README_rkopt.md
-* 有关yolo8模型的转换说明: https://github.com/airockchip/ultralytics_yolov8/blob/main/RKOPT_README.zh-CN.md
-* 强烈推荐使用rk版yolo5，单独训练rk版yolo5模型并转换为rknn，训练转换文档：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
+### 如何训练支持瑞芯微设备的模型
+* 特别注意：如果yolo5或yolo8官方代码训练的pt模型转换onnx模型，是无法用于转换rknn模型的，即使能转换，rk设备也无法正常使用
 
-### x86/linux 安装环境
+* 训练rk版yolo5模型请参考：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
+* 训练rk版yolo8模型请参考：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo8
+
+
+### 安装依赖库
 ~~~
 //环境说明
-这里仅提供了x86/linux+python3.8版本的rknn库环境，如需其他环境请自行到rk官网查找
+将onnx模型转换为rknn模型，必须在x86架构linux系统的环境下进行转换，请提前准备相关环境
+
 
 //创建虚拟环境
 python -m venv venv

@@ -74,11 +74,9 @@ trtexec --onnx=./checkpoint/model.onnx --saveEngine=best.fp16.engine --fp16 --mi
 
 ~~~
 
-### 数据集网站
-* 车型9分类数据集 [https://www.beixiaocai.com/model-detail/DATASETSxfajKZIz1](https://www.beixiaocai.com/model-detail/DATASETSxfajKZIz1)
-* 猫狗2分类数据集 [https://www.beixiaocai.com/model-detail/DATASETS8dCuvPcq1](https://www.beixiaocai.com/model-detail/DATASETS8dCuvPcq1)
-* CIFAR-10分类数据集 [https://www.beixiaocai.com/model-detail/DATASETSivE5CV0n1](https://www.beixiaocai.com/model-detail/DATASETSivE5CV0n1)
-
+### Train_ResNet训练模型数据集
+* 【免费提供】猫狗2分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/982dd16cb29d
+* 【免费提供】车型9分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/f698d0e99a4b
 
 #### Windows系统安装Python虚拟环境
 ~~~

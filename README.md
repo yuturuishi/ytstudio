@@ -10,6 +10,7 @@
 
 ### 介绍
 * Train_yolo8: yolo8官方训练框架
+* Train_yolo11: yolo11官方训练框架
 * Train_rk_yolo5: 适用于瑞芯微设备的yolo5模型训练框架
 * Train_rk_yolo8: 适用于瑞芯微设备的yolo8模型训练框架
 * onnx2rknn: 适用于瑞芯微设备的onnx模型转换为rknn模型工具
@@ -29,6 +30,10 @@
 * [xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2024/12/16
+* 新增Train_yolo11
+* 更新Train_yolo8/Train_yolo11/Train_ResNet推荐数据集链接，增加了更为优质的训练数据集链接
+
 #### 2024/11/24 
 * 新增适用于瑞芯微设备的yolo8模型训练框架Train_rk_yolo8
 * 优化Train_rk_yolo5的使用说明

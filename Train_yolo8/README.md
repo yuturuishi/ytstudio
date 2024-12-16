@@ -86,15 +86,15 @@ trtexec --onnx=yolov8n.onnx --saveEngine=yolov8n.fp16.engine --fp16
 
 ### yolo8训练模型推荐数据集（数据集来自闲鱼商家，需要的用户可以前往购买）
 
-* 【闲鱼】[https://m.tb.cn/h.TfTfzjj?tk=1fJl3xAWOQR](https://m.tb.cn/h.TfTfzjj?tk=1fJl3xAWOQR) HU9196 「快来捡漏【抽烟检测数据集（共计7375张）】」
-* 【闲鱼】[https://m.tb.cn/h.TUbJRRQ?tk=HjE23xA4p4l](https://m.tb.cn/h.TUbJRRQ?tk=HjE23xA4p4l) CZ3456 「快来捡漏【反光衣检测数据集（共计1083张）】」
-* 【闲鱼】[https://m.tb.cn/h.TfoLXjr?tk=vBP23xAUPbf](https://m.tb.cn/h.TfoLXjr?tk=vBP23xAUPbf) HU0025 「快来捡漏【火焰烟雾检测数据集（共计2119张）】」
-* 【闲鱼】[https://m.tb.cn/h.TfThtgE?tk=MHWq3xAfjwj](https://m.tb.cn/h.TfThtgE?tk=MHWq3xAfjwj) CZ3456 「快来捡漏【人头、安全帽检测数据集（共计11592张）】」
-* 【闲鱼】[https://m.tb.cn/h.TfoLraA?tk=5l003xAUTyH](https://m.tb.cn/h.TfoLraA?tk=5l003xAUTyH) HU9196 「快来捡漏【学生课堂行为数据集。数据包含3类学生课堂常见行为：举手,看书】」
-* 【闲鱼】[https://m.tb.cn/h.TfT7SWh?tk=GdHk3xA52La](https://m.tb.cn/h.TfT7SWh?tk=GdHk3xA52La) CZ3452 「快来捡漏【打架检测数据集（共计2831张）】」
-* 【闲鱼】[https://m.tb.cn/h.Tf4AyLZ?tk=6bSr3xA598g](https://m.tb.cn/h.Tf4AyLZ?tk=6bSr3xA598g) CZ0001 「快来捡漏【粉尘检测数据集（共计3833张）】」
-* 【闲鱼】[https://m.tb.cn/h.TfTijoq?tk=bFBQ3xAgdGi](https://m.tb.cn/h.TfTijoq?tk=bFBQ3xAgdGi) CZ0015 「快来捡漏【睡岗检测数据集（共计2123张）】」
-* 【闲鱼】[https://m.tb.cn/h.TfTi03n?tk=grPd3xA5vM2](https://m.tb.cn/h.TfTi03n?tk=grPd3xA5vM2) CZ0002 「快来捡漏【站立，摔倒，坐，深蹲，跑5个人体动作数据集（共计5422张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfTfzjj?tk=1fJl3xAWOQR](https://m.tb.cn/h.TfTfzjj?tk=1fJl3xAWOQR)【抽烟检测数据集（共计7375张）】」
+* 【闲鱼】[https://m.tb.cn/h.TUbJRRQ?tk=HjE23xA4p4l](https://m.tb.cn/h.TUbJRRQ?tk=HjE23xA4p4l)【反光衣检测数据集（共计1083张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfoLXjr?tk=vBP23xAUPbf](https://m.tb.cn/h.TfoLXjr?tk=vBP23xAUPbf)【火焰烟雾检测数据集（共计2119张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfThtgE?tk=MHWq3xAfjwj](https://m.tb.cn/h.TfThtgE?tk=MHWq3xAfjwj)【人头、安全帽检测数据集（共计11592张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfoLraA?tk=5l003xAUTyH](https://m.tb.cn/h.TfoLraA?tk=5l003xAUTyH)【学生课堂行为数据集。数据包含3类学生课堂常见行为：举手,看书】」
+* 【闲鱼】[https://m.tb.cn/h.TfT7SWh?tk=GdHk3xA52La](https://m.tb.cn/h.TfT7SWh?tk=GdHk3xA52La)【打架检测数据集（共计2831张）】」
+* 【闲鱼】[https://m.tb.cn/h.Tf4AyLZ?tk=6bSr3xA598g](https://m.tb.cn/h.Tf4AyLZ?tk=6bSr3xA598g)【粉尘检测数据集（共计3833张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfTijoq?tk=bFBQ3xAgdGi](https://m.tb.cn/h.TfTijoq?tk=bFBQ3xAgdGi)【睡岗检测数据集（共计2123张）】」
+* 【闲鱼】[https://m.tb.cn/h.TfTi03n?tk=grPd3xA5vM2](https://m.tb.cn/h.TfTi03n?tk=grPd3xA5vM2)【站立，摔倒，坐，深蹲，跑5个人体动作数据集（共计5422张）】」
 
 ### Windows系统安装Python虚拟环境
 ~~~

@@ -13,6 +13,7 @@
 * Train_yolo11: yolo11官方训练框架
 * Train_rk_yolo5: 适用于瑞芯微设备的yolo5模型训练框架
 * Train_rk_yolo8: 适用于瑞芯微设备的yolo8模型训练框架
+* Train_rk_yolo11: 适用于瑞芯微设备的yolo11模型训练框架
 * onnx2rknn: 适用于瑞芯微设备的onnx模型转换为rknn模型工具
 * Train_ResNet: 基于resnet的图片分类算法训练框架
 * Train_CnnLstm: 基于cnn+lstm的视频分类算法训练框架
@@ -26,10 +27,14 @@
 ### 相关工具
 * [视频分割图片工具 hs](https://gitee.com/Vanishi/BXC_hs)
 * [互联网图片样本下载工具 DownloadImage](https://gitee.com/Vanishi/BXC_DownloadImage)
-* [图片标注样本工具 labelme](https://pan.quark.cn/s/e255a8c4dd2e)
+* [图片标注样本工具 labelme](https://pan.quark.cn/s/7e6accce2a3e)
 * [xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2025/01/06
+* 新增Train_rk_yolo11
+* onnx2rknn更新至rk2.3.0，并支持arm和x86两种架构
+
 #### 2024/12/16
 * 新增Train_yolo11
 * 更新Train_yolo8/Train_yolo11/Train_ResNet推荐数据集链接，增加了更为优质的训练数据集链接

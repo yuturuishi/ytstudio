@@ -1,0 +1,30 @@
+FROM ubuntu:20.04
+
+# 作者信息
+MAINTAINER bxc<bilibili_bxc@126.com>
+
+#切换到root用户
+USER root
+	
+# 安装依赖包
+RUN apt -y update
+RUN apt -y install openssh-server
+RUN apt -y install unzip net-tools vim psmisc htop
+RUN apt -y install gcc g++ make cmake gdb
+RUN apt -y install pkg-config
+RUN apt -y install python3-pip
+
+
+# 删除缓存
+RUN rm -rf /var/lib/apt/lists/*
+
+# 拷贝文件
+WORKDIR /root/
+COPY bus.jpg  /root/
+COPY dataset.txt  /root/
+COPY 3rdparty-x86  /root/3rdparty-x86
+COPY onnx2rknn_XcFaceNet.py  /root/
+COPY onnx2rknn_Yolo.py  /root/
+
+RUN pip3 install --retries 60  -r 3rdparty-x86/requirements_cp38-2.3.0.txt
+RUN pip3 install 3rdparty-x86/rknn_toolkit2-2.3.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl

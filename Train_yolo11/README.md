@@ -13,21 +13,21 @@
 | ---------- |------------------|
 | python     | 3.8+             |
 
-### 安装Python（推荐Python3.8或者之后的版本）
+### 安装Python（Linux建议Python3.8，Windows建议Python3.10）
 * [python-官网下载地址](https://www.python.org/getit/)
 * [python-夸克网盘下载地址](https://pan.quark.cn/s/72df133d1343)
 
 
-### 安装环境请注意
+### 推荐使用Python虚拟环境
 * 在使用python开发项目时，推荐使用python的虚拟环境，因为同一台电脑上很可能会安装多个python项目，而不同的python项目可能会使用不同的依赖库，为了避免依赖库不同而导致的冲突，强烈建议使用python虚拟环境
 * 关于如何使用python虚拟环境，非常简单，文档最下面提供Windows系统和Linux系统创建和使用虚拟环境的方法
 
 
-### Windows系统安装 pytorch-cpu版本yolo11
+### Python安装 pytorch-cpu版本yolo11（Linux建议Python3.8，Windows建议Python3.10）
 * pip install ultralytics==8.3.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
 * pip install torch==2.1.2 torchvision==0.16.2 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-### Windows系统安装 pytorch-cuda版本yolo11
+### Python安装 pytorch-cuda版本yolo11（Linux建议Python3.8，Windows建议Python3.10）
 * pip install ultralytics==8.3.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
 * pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https://download.pytorch.org/whl/cu121
 * 注意：安装pytorch-gpu训练环境，请根据自己的电脑硬件选择cuda版本，比如我上面选择的https://download.pytorch.org/whl/cu121，并非适用所有电脑设备，请根据自己的设备选择

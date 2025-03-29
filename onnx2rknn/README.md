@@ -31,7 +31,7 @@ docker run -d -i -t -u root --privileged -e LANG=C.UTF-8 x86-onnx2rknn:20250329 
 
 #### 方式2：在x86处理器编译模型转换环境
 ~~~
-//使用gcc>=9.4的x86-Linux系统（建议使用Ubuntu20.04）
+//使用gcc>=9.4的x86-Linux系统（强烈建议使用Ubuntu20.04）
 
 //确保系统Python版本是3.8
 
@@ -50,7 +50,7 @@ pip install 3rdparty-x86/rknn_toolkit2-2.3.0-cp38-cp38-manylinux_2_17_x86_64.man
 #### 方式3：在arm处理器编译模型转换环境
 
 ~~~
-//使用gcc>=9.4的x86-Linux系统（建议使用Ubuntu20.04）
+//使用gcc>=9.4的arm-Linux系统（强烈建议使用Ubuntu20.04）
 
 //确保系统Python版本是3.8
 

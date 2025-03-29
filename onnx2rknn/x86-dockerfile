@@ -12,6 +12,7 @@ RUN apt -y install openssh-server
 RUN apt -y install unzip net-tools vim psmisc htop
 RUN apt -y install gcc g++ make cmake gdb
 RUN apt -y install pkg-config
+RUN apt -y install libgl1-mesa-glx
 RUN apt -y install python3-pip
 
 

@@ -24,8 +24,8 @@ python -m venv venv
 //linux系统激活虚拟环境
 source venv/bin/activate
 
-//解压xc-rk-yolo8.zip
-注意注意注意！！！直接解压xc-rk-yolo8.zip到当前文件夹，不要出现多层级，确保解压后根目录下出现了ultralytics文件夹
+//解压rk_yolo8_source.zip
+注意注意注意！！！解压rk_yolo8_source.zip到当前文件夹，不要出现多层级，确保解压后根目录下出现了ultralytics文件夹
 
 //开始安装依赖库（本仓库的安装依赖toml文件，并不是传统requirements.txt的方式，请注意区别）
 
@@ -61,7 +61,7 @@ venv\Scripts\activate
 python -m pip install --upgrade pip
 
 //解压rk_yolo8_source.zip
-注意注意注意！！！直接解压rk_yolo8_source.zip到当前文件夹，不要出现多层级，确保解压后根目录下出现了ultralytics文件夹
+注意注意注意！！！解压rk_yolo8_source.zip到当前文件夹，不要出现多层级，确保解压后根目录下出现了ultralytics文件夹
 
 //开始安装依赖库（本仓库的安装依赖toml文件，并不是传统requirements.txt的方式，请注意区别）
 
@@ -90,7 +90,7 @@ pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https
 
 ### 第二步（训练模型）
 ~~~
-//查看已安装的rk-yolo8版本
+//查看已安装的yolo8版本
 yolo -V
 
 //训练检测模型（gpu版本）

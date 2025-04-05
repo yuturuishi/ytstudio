@@ -94,11 +94,11 @@ pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https
 yolo -V
 
 //训练检测模型（gpu版本）
-yolo detect train model=yolov8n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cuda
+yolo detect train model=yolo11n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cuda
 （注意：关于/datasets/data.yaml文件，是指向训练数据集的配置文件，如果不清楚可以先下载一份数据集参考下）
 
 //训练检测模型（cpu版本）
-yolo detect train model=yolov8n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cpu
+yolo detect train model=yolo11n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cpu
 
 //测试模型
 yolo detect predict model=runs/train/best.pt source=test.jpg

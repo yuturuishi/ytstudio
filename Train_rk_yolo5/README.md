@@ -9,40 +9,32 @@
 * github开源地址：https://github.com/beixiaocai/BXC_AutoML
 
 
-### 基础环境
-| 程序         | 版本               |
-| ---------- |------------------|
-| python     | 3.8+             |
-| 依赖库      | requirements.txt |
-
-### 特别特别注意！！！
-* 请不要从yolo5的github官方仓库下载代码！！！
-* 本模块的代码来自于 https://github.com/airockchip/yolov5
-* https://github.com/airockchip/yolov5 的代码来自于 https://github.com/ultralytics/yolov5 
-
-### 虚拟环境安装依赖库
+### 第一步（安装模型训练环境）
 
 ~~~
 
 //创建虚拟环境
 python -m venv venv
 
-//windows系统激活虚拟环境
+//windows系统激活虚拟环境（建议python3.10，其他python的依赖库版本可能会有所不同，也可以根据报错自行修改版本）
 venv\Scripts\activate
 
-//linux系统激活虚拟环境
+//linux系统激活虚拟环境（建议python3.8，其他python的依赖库版本可能会有所不同，也可以根据报错自行修改版本）
 source venv/bin/activate
 
 //安装依赖
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-//（如果电脑有英伟达显卡，并且安装了显卡驱动，可以安装cuda版pytorch用于训练加速）
+//（如果电脑没有英伟达显卡，可以安装cpu版pytorch2.1.0）
+pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0
+
+//（如果电脑有英伟达显卡，并且安装了显卡驱动，可以安装cuda版pytorch2.1.0加速）
 pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https://download.pytorch.org/whl/cu121
 
 ~~~
 
 
-### 训练模型
+### 第二步（训练模型）
 ~~~
 
 //开启训练
@@ -58,7 +50,7 @@ python detect.py  --weights=/data/runs/train/exp/weights/best.pt --source=bus.jp
 
 ~~~
 
-### 模型转换：pt模型->onnx模型
+### 第三步（模型转换：pt模型->onnx模型）
 
 ~~~
 
@@ -74,10 +66,16 @@ python export.py --rknpu --weight yolov5n.pt
 ~~~
 
 
-### 模型转换：onnx模型->rknn模型
+### 第四步（模型转换：onnx模型->rknn模型）
 
 ~~~
 //将rk设备支持的onnx转换为rknn模型（参考文档）
 https://gitee.com/Vanishi/BXC_AutoML/tree/master/onnx2rknn
 
 ~~~
+
+
+### 其他
+* rk版yolo5代码和yolo5官方代码训练的模型是不通用的
+* 务必不要从yolo5的github官方仓库下载代码！！！本模块的代码来自于 https://github.com/airockchip/yolov5
+* https://github.com/airockchip/yolov5 来自于 https://github.com/ultralytics/yolov5 

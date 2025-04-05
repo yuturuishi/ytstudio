@@ -8,10 +8,6 @@
 * gitee开源地址：https://gitee.com/Vanishi/BXC_AutoML
 * github开源地址：https://github.com/beixiaocai/BXC_AutoML
 
-### 基础环境
-| 程序         | 版本               |
-| ---------- |------------------|
-| python     | 3.8+             |
 
 ### 安装Python（Linux建议Python3.8，Windows建议Python3.10）
 * [python-官网下载地址](https://www.python.org/getit/)

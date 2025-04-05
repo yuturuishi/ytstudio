@@ -31,6 +31,9 @@
 * [视频行为分析系统v4 xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2025/04/05
+* 更新Train_rk_yolo11/Train_rk_yolo8/Train_rk_yolo5安装文档，降低安装训练环境的难度，降低安装出错的可能性
+
 #### 2025/03/28
 * 更新onnx2rknn，新增支持docker版模型转换方式
 * 优化Train_yolo8/README.md，Train_yolo11/README.md

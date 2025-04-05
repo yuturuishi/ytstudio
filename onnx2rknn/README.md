@@ -1,10 +1,10 @@
-# onnx模型转换为rknn模型
+# onnx2rknn
 * 在x86或arm架构的处理器上，将onnx模型转换为rknn模型
 
-### 第一步（开始安装模型转换环境）
-* 如下提供三种构建模型转换环境的方式，任选其一
+### 第一步（安装模型转换环境）
+* 如下提供三种安装模型转换环境的方式，任选其一
 
-#### 方式1：在x86处理器上构建docker版模型转换环境
+#### 安装方式1：在x86安装docker版模型转换环境
 ~~~
 
 //构建镜像
@@ -29,11 +29,10 @@ docker run -d -i -t -u root --privileged -e LANG=C.UTF-8 x86-onnx2rknn:20250329 
 
 ~~~
 
-#### 方式2：在x86处理器编译模型转换环境
+#### 安装方式2：在x86（Linux）安装模型转换环境
 ~~~
-//使用gcc>=9.4的x86-Linux系统（强烈建议使用Ubuntu20.04）
-
-//确保系统Python版本是3.8
+//首先，对于新手而言，强烈建议使用Ubuntu20.04，并确保系统默认Python版本是Python3.8
+并不是不支持其它系统或其他Python版本，主要是因为Python依赖库版本很容易不一致，不一致后虽然容易解决，但新手似乎不具备这个能力
 
 //创建虚拟环境
 python3 -m venv venv
@@ -47,12 +46,11 @@ pip install 3rdparty-x86/rknn_toolkit2-2.3.0-cp38-cp38-manylinux_2_17_x86_64.man
 
 ~~~
 
-#### 方式3：在arm处理器编译模型转换环境
+#### 安装方式3：在arm（Linux）安装模型转换环境
 
 ~~~
-//使用gcc>=9.4的arm-Linux系统（强烈建议使用Ubuntu20.04）
-
-//确保系统Python版本是3.8
+//首先，对于新手而言，强烈建议使用Ubuntu20.04，并确保系统默认Python版本是Python3.8
+并不是不支持其它系统或其他Python版本，主要是因为Python依赖库版本很容易不一致，不一致后虽然容易解决，但新手似乎不具备这个能力
 
 //创建虚拟环境
 python3 -m venv venv
@@ -66,7 +64,7 @@ pip install 3rdparty-arm/rknn_toolkit2-2.3.0-cp38-cp38-manylinux_2_17_aarch64.ma
 
 ~~~
 
-### 第二步（开始进行模型转换）
+### 第二步（模型转换：onnx模型->rknn模型）
 * 首先，看到本文档的你，请务必清楚的知道：用于转换rknn的onnx，并不是通用的onnx，关于这一点，如果你还是不明白，请首先查看如下文档
 * 训练rk版yolo5并获得onnx模型文档：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo5
 * 训练rk版yolo8并获得onnx模型文档：https://gitee.com/Vanishi/BXC_AutoML/tree/master/Train_rk_yolo8

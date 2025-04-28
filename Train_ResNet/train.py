@@ -14,9 +14,11 @@ ssl._create_default_https_context = ssl._create_unverified_context
 
 
 logger = CreateLogger(logDir="log", prefix="train", is_show_console=True)
+
+# MODEL_NAME = "vgg16"
+# MODEL_NAME = "resnet101"
 # MODEL_NAME = "resnet50"
 MODEL_NAME = "resnet18"
-# MODEL_NAME = "vgg16"
 
 def train_eval(model, criterion, val_loader, epoch):
     epoch_start = time.time()
@@ -27,7 +29,11 @@ def train_eval(model, criterion, val_loader, epoch):
     with torch.no_grad():
         for i, (image, target) in enumerate(val_loader):
             batch_start = time.time()
-            image, target = image.cuda(), target.cuda()
+            if args.device == "cpu":
+                pass
+            else:
+                image, target = image.cuda(), target.cuda()
+
             output = model(image)
             loss = criterion(output, target)
 

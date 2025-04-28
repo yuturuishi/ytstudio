@@ -82,16 +82,9 @@ def handle():
 
 
 if __name__ == '__main__':
-    images_dir = "D:\\datasets\\sample\\knife-gun_group\\train\\images"
-    labels_dir = "D:\\datasets\\sample\\knife-gun_group\\train\\labels"
-    classify_dir = "D:\\datasets\\sample\\knife-gun_group\\knife-gun_d2c"
 
-    # images_dir = "D:\\datasets\\sample\\dusk_group\\dust\\train\\images"
-    # labels_dir = "D:\\datasets\\sample\\dusk_group\\dust\\train\\labels"
-    # classify_dir = "D:\\datasets\\sample\\dusk_group\\dust_d2c"
-
-    # images_dir = "E:\\ai\\datasets\\bxc_detect_sample_stand_fall_sit_squat_run\\valid\\images"
-    # labels_dir = "E:\\ai\\datasets\\bxc_detect_sample_stand_fall_sit_squat_run\\valid\\labels"
-    # classify_dir = "E:\\ai\\datasets\\bxc_classify_sample_person\\val"
+    images_dir = "F:\\ai\\data\\face_group\\detect\\train\\images"
+    labels_dir = "F:\\ai\\data\\face_group\\detect\\train\\labels"
+    classify_dir = "F:\\ai\\data\\face_group\\classify"
 
     handle()

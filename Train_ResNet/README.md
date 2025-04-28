@@ -8,28 +8,54 @@
 * gitee开源地址：https://gitee.com/Vanishi/BXC_AutoML
 * github开源地址：https://github.com/beixiaocai/BXC_AutoML
 
-
-### 基础环境
-| 程序         | 版本               |
-| ---------- |------------------|
-| python     | 3.8+             |
-| 依赖库      | requirements.txt |
-
-### 首先安装Python，推荐安装Python3.10
+### 安装环境请注意
+* 在使用python开发项目时，推荐使用python的虚拟环境。因为同一台电脑上很可能会安装多个python项目，而不同的python项目可能会使用不同的依赖库，为了避免依赖库不同而导致的冲突，可以使用python虚拟环境
+* 关于如何使用python虚拟环境，其实非常简单，文档最下面提供Windows系统和Linux系统创建和使用虚拟环境的方法
+* Windows建议使用Python3.10，Linux建议使用Python3.8
 * [python官网下载地址](https://www.python.org/getit/)
 * [python网盘下载地址](https://pan.quark.cn/s/72df133d1343)
 
-### Windows系统安装 pytorch-cpu依赖库
+#### Windows系统安装Python虚拟环境
+~~~
+
+//创建虚拟环境
+python -m venv venv
+
+//切换到虚拟环境
+venv\Scripts\activate
+
+//更新虚拟环境的pip版本
+python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+//在虚拟环境中安装依赖库
+python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+~~~
+
+#### Linux系统安装Python虚拟环境
+
+~~~
+//创建虚拟环境
+python -m venv venv
+
+//激活虚拟环境
+source venv/bin/activate
+
+//更新虚拟环境的pip版本
+python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+//在虚拟环境中安装依赖库
+python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+~~~
+
+### 安装pytorch-cpu依赖库
 * pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-### Windows系统安装 pytorch-gpu依赖库
+### 安装pytorch-gpu依赖库
 * pip install -r requirements-gpu.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 * pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https://download.pytorch.org/whl/cu121
 * 注意：安装pytorch-gpu训练环境，请根据自己的电脑硬件选择cuda版本，比如我上面选择的https://download.pytorch.org/whl/cu121，并非适用所有电脑设备，请根据自己的设备选择
 
-### 安装环境请注意
-* 在使用python开发项目时，推荐使用python的虚拟环境。因为同一台电脑上很可能会安装多个python项目，而不同的python项目可能会使用不同的依赖库，为了避免依赖库不同而导致的冲突，可以使用python虚拟环境
-* 关于如何使用python虚拟环境，其实非常简单，文档最下面提供Windows系统和Linux系统创建和使用虚拟环境的方法
 
 ### 如何使用
 ~~~
@@ -74,59 +100,11 @@ trtexec --onnx=./checkpoint/model.onnx --saveEngine=best.fp16.engine --fp16 --mi
 
 ~~~
 
-### Train_ResNet训练模型数据集
+### 训练数据集推荐
 * 【免费提供】猫狗2分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/982dd16cb29d
 * 【免费提供】车型9分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/f698d0e99a4b
 
-#### Windows系统安装Python虚拟环境
-~~~
 
-//创建虚拟环境
-python -m venv venv
-
-//切换到虚拟环境
-venv\Scripts\activate
-
-//更新虚拟环境的pip版本
-python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
-
-//在虚拟环境中安装依赖库
-python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
-~~~
-
-#### Linux系统安装Python虚拟环境
-
-~~~
-//创建虚拟环境
-python -m venv venv
-
-//激活虚拟环境
-source venv/bin/activate
-
-//更新虚拟环境的pip版本
-python -m pip install --upgrade pip -i https://pypi.tuna.tsinghua.edu.cn/simple
-
-//在虚拟环境中安装依赖库
-python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
-
-~~~
-
-
-### pytorch常见内置网络结构
-
-~~~
-
-import torchvision
-
-from torchvision.models.resnet import ResNet
-from torchvision.models.resnet import ResNet34_Weights
-from torchvision.models.resnet import ResNet18_Weights
-
-from torchvision.models.vgg import VGG
-from torchvision.models.vgg import VGG11_Weights
-
-
-~~~
 
 
 

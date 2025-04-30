@@ -5,7 +5,7 @@
 # Logs
 log
 logs
-checkpoint
+checkpoint*
 *.log
 venv/*
 

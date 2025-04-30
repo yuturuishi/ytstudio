@@ -16,6 +16,7 @@
 * Train_rk_yolo11: 适用于瑞芯微设备的yolo11模型训练框架
 * onnx2rknn: 适用于瑞芯微设备的onnx模型转换为rknn模型工具
 * Train_ResNet: 基于resnet的图片分类算法训练框架
+* Train_XcFaceNet: 基于mobilenet的人脸特征提取算法训练框架
 * Train_CnnLstm: 基于cnn+lstm的视频分类算法训练框架
 * labeltools: 样本转换脚本
 
@@ -31,6 +32,10 @@
 * [视频行为分析系统v4 xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2025/04/30
+* 新增Train_XcFaceNet
+* Train_XcFaceNet是人脸特征提取算法的训练框架
+* Train_XcFaceNet训练的人脸特征提取模型，可以非常简单的添加到视频行为分析系统v4进行使用
 #### 2025/04/29
 * 更新Train_ResNet，优化纯cpu环境下训练模型的bug
 #### 2025/04/05

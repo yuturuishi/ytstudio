@@ -7,7 +7,7 @@ import os
 if __name__ == '__main__':
 
     MODEL_DIR = "models"
-    onnx_filename = "ResNet_15_dogCat.onnx"
+    onnx_filename = "ResNet_model.onnx"
     platform = 'rk3588'
     do_quant = True # i8,u8,fp
     width = 224

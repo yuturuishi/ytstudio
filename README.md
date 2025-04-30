@@ -36,6 +36,7 @@
 * 新增Train_XcFaceNet
 * Train_XcFaceNet是人脸特征提取算法的训练框架
 * Train_XcFaceNet训练的人脸特征提取模型，可以非常简单的添加到视频行为分析系统v4进行使用
+* onnx2rknn新增onnx2rknn_ResNet.py
 #### 2025/04/29
 * 更新Train_ResNet，优化纯cpu环境下训练模型的bug
 #### 2025/04/05

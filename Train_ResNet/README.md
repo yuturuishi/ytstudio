@@ -100,11 +100,7 @@ trtexec --onnx=./checkpoint/model.onnx --saveEngine=best.fp16.engine --fp16 --mi
 
 ~~~
 
-### 训练数据集推荐
-* 【免费提供】猫狗2分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/982dd16cb29d
-* 【免费提供】车型9分类数据集-夸克网盘下载链接 https://pan.quark.cn/s/f698d0e99a4b
-
-
-
-
+### 训练数据集（免费下载）
+* 猫狗2分类数据集-夸克网盘下载地址 https://pan.quark.cn/s/982dd16cb29d
+* 车型9分类数据集-夸克网盘下载地址 https://pan.quark.cn/s/f698d0e99a4b
 

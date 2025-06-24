@@ -15,9 +15,10 @@
 * Train_rk_yolo8: 适用于瑞芯微设备的yolo8模型训练框架
 * Train_rk_yolo11: 适用于瑞芯微设备的yolo11模型训练框架
 * onnx2rknn: 适用于瑞芯微设备的onnx模型转换为rknn模型工具
-* Train_ResNet: 基于resnet的图片分类算法训练框架
-* Train_XcFaceNet: 基于mobilenet的人脸特征提取算法训练框架
-* Train_CnnLstm: 基于cnn+lstm的视频分类算法训练框架
+* Train_ResNet: 基于ResNet的图片分类算法训练框架
+* Train_XcFaceNet: 基于MobileNet的人脸特征提取算法训练框架
+* Train_PlateNet: 基于PaddleOCR框架和PP-OCRv4开源模型训练商用级高质量车牌识别模型
+* Train_CnnLstm: 基于Cnn+Lstm的视频分类算法训练框架
 * labeltools: 样本转换脚本
 
 ### 相关视频教程
@@ -32,6 +33,9 @@
 * [视频行为分析系统v4 xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2025/06/24
+* 新增Train_PlateNet
+* 优化labeltools/dataset_detect_reset_detect.py
 #### 2025/06/03
 * 新增免费下载的训练数据集
 #### 2025/04/30
@@ -70,6 +74,7 @@
 
 ### 训练数据集（免费下载）
 * 训练数据集-夸克网盘下载地址：https://pan.quark.cn/s/5dcc2f724bcc
+* 检测攀爬数据集20250624
 * 检测抽烟数据集20241012
 * 检测打架数据集20241012
 * 检测反光衣数据集20241013

@@ -4,7 +4,7 @@ import time
 import shutil
 
 g_label2index = {
-    "water": 0
+    "cartons": 0
 }
 
 
@@ -112,9 +112,8 @@ def handle_parent(labelme_parent_dir, detect_dir):
 
 
 if __name__ == '__main__':
-    print("__main__")
 
     handle(
-        labelme_dir="C:\\Users\\fufu\\Desktop\\action_video\\20240821waterlevel",
-        detect_dir="D:\\datasets\\bxc_segment_sample\\20240821waterlevel\\train"
+        labelme_dir="F:\\ai\\data\\20250712cartons\\cartons_group",
+        detect_dir="F:\\ai\\data\\20250712cartons\\cartons_group_segment\\train"
     )

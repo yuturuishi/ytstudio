@@ -4,8 +4,9 @@ import time
 import shutil
 
 g_label2index = {
-    "person": 0,
-    "bicycle": 1,
+    "cartons": 0,
+    "ConveyorBelt": 1,
+    "cart": 2,
     # "gun": 1,
     # "dao": 2,
     # "baipai": 3
@@ -48,11 +49,11 @@ def handle(labelme_dir, detect_dir, flag=None):
 
             if len(names) == 2:
                 name = names[0]
-                print("parse1:", len(names), "name=", name)
+                print("parse1 success filename=%s,name=%s,len(names)=%d " % (filename, name, len(names)))
             else:
                 if filename.endswith(".json"):
                     name = filename[0:-5]
-                print("parse2:", len(names), "name=", name)
+                    print("parse2 success filename=%s,name=%s,len(names)=%d " % (filename, name, len(names)))
 
             if name:
                 print("开始处理第%d张图片%s" % (index, filename))
@@ -99,25 +100,25 @@ def handle(labelme_dir, detect_dir, flag=None):
 
                                 label_index = g_label2index.get(label, None)
                                 if label_index is None:
-                                    print("\t未定义的标签名:json_filepath=%s" % json_filepath)
+                                    print("\t未定义的标签名,json_filepath=%s" % json_filepath)
                                 else:
                                     line_content = "%d %.6f %.6f %.6f %.6f\n" % (label_index, x_center, y_center, w, h)
                                     save_label_f.write(line_content)
                                     success_count += 1
                             else:
-                                print("\t目标框超过了背景范围")
+                                print("发生错误,imagePath_abs=%s,e=%s" % (imagePath_abs, str("目标框超过了背景范围")))
 
                             j += 1
                         save_label_f.close()
 
 
                     except Exception as e:
-                        print("处理图片时发生错误：", e)
+                        print("发生未知错误,imagePath_abs=%s,e=%s"%(imagePath_abs, str(e)))
 
                     if success_count > 0:
                         shutil.copyfile(imagePath_abs, save_image_filepath)
                     else:
-                        print("图片(%s)无目标框，删除label文件: " % imagePath_abs)
+                        print("发生错误,imagePath_abs=%s,e=%s" % (imagePath_abs, str("无目标，已删除label文件")))
                         try:
                             os.remove(save_label_filepath)
                         except:
@@ -128,7 +129,7 @@ def handle(labelme_dir, detect_dir, flag=None):
 
                 index += 1
             else:
-                print("filename=%s format error" % str(filename))
+                print("parse error filename=%s,len(names)=%d " % (filename, len(names)))
 
 def handle_parent(labelme_parent_dir, detect_dir):
     print("handle_parent() start")
@@ -145,17 +146,14 @@ def handle_parent(labelme_parent_dir, detect_dir):
 if __name__ == '__main__':
     print("__main__")
 
-    handle(
-        labelme_dir="E:\\data\\20240918cocos_bicycle",
-        detect_dir="E:\\data\\20240918cocos_bicycle_detect\\train"
-    )
-    
-    
-
-    """ 
+    # handle(
+    #     labelme_dir="D:\\file\\data",
+    #     detect_dir="F:\\ai\\data\\20250712factory\\factory_group0715_detect\\train"
+    # )
+ 
 
     handle_parent(
-        labelme_parent_dir="D:\\datasets\\sample\\knife_gun_group",
-        detect_dir="D:\\datasets\\bxc_detect_sample\\knife_gun_group20240828001\\train"
+        labelme_parent_dir="F:\\ai\\data\\20250712factory\\factory_group0718",
+        detect_dir="F:\\ai\\data\\20250712factory\\factory_group0718_yolo_detect\\train"
     )
-    """
+

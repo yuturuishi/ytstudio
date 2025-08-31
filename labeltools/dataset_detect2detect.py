@@ -67,14 +67,14 @@ def handle(src_detect_dir, dst_detect_dir, freq=5):
 
 if __name__ == '__main__':
     # 将训练样本按照指定频率拆分一部分到测试样本
+    # handle(
+    #     src_detect_dir="F:\\ai\\data\\20250712factory\\factory_group0724_yolo_detect\\train",
+    #     dst_detect_dir="F:\\ai\\data\\20250712factory\\factory_group0724_yolo_detect\\valid",
+    #     freq=5
+    # )
+
     handle(
-        src_detect_dir="F:\\ai\\data\\20250712factory\\factory_group0718_yolo_detect\\train",
-        dst_detect_dir="F:\\ai\\data\\20250712factory\\factory_group0718_yolo_detect\\valid",
-        freq=5
-    )
-    exit(0)
-    handle(
-        src_detect_dir="F:\\ai\\data\\20250712factory\\factory_group_detect\\train",
-        dst_detect_dir="F:\\ai\\data\\20250712factory\\factory_group_detect\\valid",
-        freq=5
+        src_detect_dir="F:\\ai\\data\\20250712factory\\label_0726_seg_yolo_seg\\train",
+        dst_detect_dir="F:\\ai\\data\\20250712factory\\label_0726_seg_yolo_seg\\valid",
+        freq=3
     )

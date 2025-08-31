@@ -153,7 +153,7 @@ if __name__ == '__main__':
  
 
     handle_parent(
-        labelme_parent_dir="F:\\ai\\data\\20250712factory\\factory_group0718",
-        detect_dir="F:\\ai\\data\\20250712factory\\factory_group0718_yolo_detect\\train"
+        labelme_parent_dir="F:\\ai\\data\\20250712factory\\factory_group0724",
+        detect_dir="F:\\ai\\data\\20250712factory\\factory_group0724_yolo_detect\\train"
     )
 

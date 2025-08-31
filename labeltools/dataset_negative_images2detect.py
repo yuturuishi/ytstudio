@@ -61,6 +61,6 @@ def handle(negative_image_dir, dst_detect_dir):
 
 if __name__ == '__main__':
     handle(
-        negative_image_dir="F:\\ai\\data\\20250605custom_fire_smoke\\20250719fire_smoke_negative",
-        dst_detect_dir="F:\\ai\\data\\20250605custom_fire_smoke\\20250719fire_smoke_negative_detect\\train"
+        negative_image_dir="F:\\ai\\data\\20250712factory\\source0724b_cartons3\\alarm",
+        dst_detect_dir="F:\\ai\\data\\20250712factory\\source0724b_cartons3\\alarm_detect\\train"
     )

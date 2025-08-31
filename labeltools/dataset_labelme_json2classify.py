@@ -84,8 +84,8 @@ def handle_parent(labelme_parent_dir, classify_dir):
 
 
 if __name__ == '__main__':
-    handle_parent(labelme_parent_dir="F:\\ai\\data\\20250712factory\\factory_group0715",
-                  classify_dir="F:\\ai\\data\\20250712factory\\factory_group0715_classify")
+    handle_parent(labelme_parent_dir="F:\\ai\\data\\20250712factory\\factory_group0724",
+                  classify_dir="F:\\ai\\data\\20250712factory\\factory_group0724_classify")
 
     """
 

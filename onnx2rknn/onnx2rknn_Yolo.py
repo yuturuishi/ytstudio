@@ -7,8 +7,8 @@ import os
 if __name__ == '__main__':
 
     MODEL_DIR = "models"
-    onnx_filename = "rk-yolov8n.onnx"
-    platform = 'rk3588'
+    onnx_filename = "rk-yolo11n.onnx"
+    platform = 'rk3568'
     do_quant = True # i8,u8,fp
     width = 640
     height = 640

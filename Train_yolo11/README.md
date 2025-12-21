@@ -1,6 +1,5 @@
 ### Train_yolo11
 * 作者：北小菜 
-* 官网：http://www.beixiaocai.com
 * 邮箱：bilibili_bxc@126.com
 * QQ：1402990689
 * 微信：bilibili_bxc
@@ -38,11 +37,11 @@
 yolo -V
 
 //训练检测模型（gpu版本）
-yolo detect train model=yolov8n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cuda
+yolo detect train model=yolo11n.pt data=xxx/data.yaml batch=-1 epochs=1000 imgsz=640 save_period=5 device=cuda 
 （注意：关于/datasets/data.yaml文件，是指向训练数据集的配置文件，如果不清楚可以先下载一份数据集参考下）
 
 //训练检测模型（cpu版本）
-yolo detect train model=yolov8n.pt data=/datasets/data.yaml batch=64 epochs=5 imgsz=640 device=cpu
+yolo detect train model=yolo11n.pt data=xxx/data.yaml batch=-1 epochs=1000 imgsz=640 save_period=5 device=cpu
 
 //测试模型
 yolo detect predict model=runs/train/best.pt source=test.jpg
@@ -64,17 +63,17 @@ yolo export model=best.pt format=openvino
 ~~~
 //安装mo命令行，将onnx转换为openvino模型
 //依赖库：pip install openvino==2024.3.0 openvino-dev==2024.3.0 onnxruntime==1.19.0 onnx==1.16.1  -i https://pypi.tuna.tsinghua.edu.cn/simple
-yolo export model=yolov8n.pt format=onnx
-mo --input_model yolov8n.onnx  --output_dir yolov8n_openvino_model
+yolo export model=yolo11n.pt format=onnx
+mo --input_model yolo11n.onnx  --output_dir yolov8n_openvino_model
 ~~~
 
 ### trtexec命令将pt模型转换为tensorrt模型
 ~~~
 //将pt模型转换为onnx格式模型
-yolo export model=yolov8n.pt format=onnx
+yolo export model=yolo11n.pt format=onnx
 
 //将onnx模型转换为tensorrt格式模型(在ovtrt版本的视频行为分析系统的xcms_core文件夹下面有trtexec工具)
-trtexec --onnx=yolov8n.onnx --saveEngine=yolov8n.fp16.engine --fp16
+trtexec --onnx=yolo11n.onnx --saveEngine=yolo11n.fp16.engine --fp16
 ~~~
 
 ### yolo11训练相关文档
@@ -83,15 +82,22 @@ trtexec --onnx=yolov8n.onnx --saveEngine=yolov8n.fp16.engine --fp16
 
 ### 训练数据集（免费下载）
 * 训练数据集-夸克网盘下载地址：https://pan.quark.cn/s/5dcc2f724bcc
+* 检测密集人群数据集20250625
+* 检测明厨亮灶数据集20250625
+* 检测攀爬数据集20250624
 * 检测抽烟数据集20241012
 * 检测打架数据集20241012
 * 检测反光衣数据集20241013
 * 检测粉尘数据集20241013
 * 检测火焰烟雾数据集20241012
-* 检测人体5动作-站着-摔倒-坐-深蹲-跑数据集20241012
 * 检测人头和安全帽数据集20241013
-* 检测睡岗数据集20241210
+* 检测人体5动作-站着-摔倒-坐-深蹲-跑数据集20241012
 * 检测学生3状态数据集20241022
+* 检测睡岗数据集20241210
+* 检测手机数据集20251206
+* 猫狗2分类数据集-夸克网盘下载地址 https://pan.quark.cn/s/982dd16cb29d
+* 车型9分类数据集-夸克网盘下载地址 https://pan.quark.cn/s/f698d0e99a4b
+* 打鼾+不打鼾语音识别2分类数据集-夸克网盘下载地址：https://pan.quark.cn/s/4d83dabff0a6
 
 ### Windows系统安装Python虚拟环境
 ~~~

@@ -1,6 +1,6 @@
 ### BXC_AutoML
 * 作者：北小菜 
-* 官网：http://www.beixiaocai.com
+* 官网：https://www.yuturuishi.com
 * 邮箱：bilibili_bxc@126.com
 * QQ：1402990689
 * 微信：bilibili_bxc
@@ -35,6 +35,8 @@
 * [视频行为分析系统v4 xcms](https://gitee.com/Vanishi/xcms)
 
 ### 更新记录
+#### 2025/12/21
+* 更新onnx2rknn/Train_yolo11/Train_yolo8/Train_rk_yolo11/Train_rk_yolo8子模块的文档
 #### 2025/10/12
 * 更新Train_ResNet，Train_AudioNet，Train_XcFaceNet，Train_PlateNet，新增Train_VideoNet
 #### 2025/06/29

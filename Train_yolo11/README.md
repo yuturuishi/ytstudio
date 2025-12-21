@@ -1,5 +1,6 @@
 ### Train_yolo11
 * 作者：北小菜 
+* 官网：https://www.yuturuishi.com
 * 邮箱：bilibili_bxc@126.com
 * QQ：1402990689
 * 微信：bilibili_bxc
@@ -38,7 +39,7 @@ yolo -V
 
 //训练检测模型（gpu版本）
 yolo detect train model=yolo11n.pt data=xxx/data.yaml batch=-1 epochs=1000 imgsz=640 save_period=5 device=cuda 
-（注意：关于/datasets/data.yaml文件，是指向训练数据集的配置文件，如果不清楚可以先下载一份数据集参考下）
+（注意：关于xxx/data.yaml文件，是指向训练数据集的配置文件，如果不清楚可以先下载一份数据集参考下）
 
 //训练检测模型（cpu版本）
 yolo detect train model=yolo11n.pt data=xxx/data.yaml batch=-1 epochs=1000 imgsz=640 save_period=5 device=cpu

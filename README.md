@@ -36,9 +36,9 @@
 
 ### 更新记录
 #### 2025/12/21
-* 更新onnx2rknn/Train_yolo11/Train_yolo8/Train_rk_yolo11/Train_rk_yolo8子模块的文档
+* 更新onnx2rknn/Train_yolo11/Train_yolo8/Train_rk_yolo11/Train_rk_yolo8模块文档
 #### 2025/10/12
-* 更新Train_ResNet，Train_AudioNet，Train_XcFaceNet，Train_PlateNet，新增Train_VideoNet
+* 更新Train_ResNet/Train_AudioNet/Train_XcFaceNet/Train_PlateNet，新增Train_VideoNet
 #### 2025/06/29
 * 新增Train_AudioNet
 #### 2025/06/24

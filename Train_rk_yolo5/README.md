@@ -29,12 +29,13 @@ pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0
 pip install opencv-python==4.5.4.60 -i https://pypi.tuna.tsinghua.edu.cn/simple
 pip install numpy==1.26.4 -i https://pypi.tuna.tsinghua.edu.cn/simple
+pip install pillow==9.0.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 //（如果电脑有英伟达显卡，并且安装了显卡驱动，可以安装cuda版pytorch2.1.0加速）
 pip install torch==2.1.0 torchaudio==2.1.0 torchvision==0.16.0 --index-url https://download.pytorch.org/whl/cu121
 pip install opencv-python==4.5.4.60 -i https://pypi.tuna.tsinghua.edu.cn/simple
 pip install numpy==1.26.4 -i https://pypi.tuna.tsinghua.edu.cn/simple
-
+pip install pillow==9.0.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
 ~~~
 
 
@@ -44,7 +45,6 @@ pip install numpy==1.26.4 -i https://pypi.tuna.tsinghua.edu.cn/simple
 //开启训练
 python train.py  --weights yolov5n.pt --data xxx/data.yaml --epochs 600 --save-period 5  --batch-size -1 --device 0
 （注意：关于xxx/data.yaml文件，是指向训练数据集的配置文件，如果不清楚可以先下载一份数据集参考下）
-
 
 //测试模型示例1
 python detect.py  --weights=yolov5n.pt --source=bus.jpg  --device=cpu

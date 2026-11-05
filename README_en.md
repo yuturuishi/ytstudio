@@ -95,11 +95,11 @@ PyTorch + CUDA | Ultralytics YOLO | OpenCV / PIL / NumPy | RKNN Toolkit / ONNX R
 
 Some training frameworks have been split into standalone repos for maintenance:
 
-- **AudioNet** (audio classification): [Gitee](https://gitee.com/yuturuishi/AudioNet) · [GitHub](https://github.com/yuturuishi/AudioNet)
-- **ResNet** (image classification): [Gitee](https://gitee.com/yuturuishi/ResNet) · [GitHub](https://github.com/yuturuishi/ResNet)
-- **VideoNet** (video classification): [Gitee](https://gitee.com/yuturuishi/VideoNet) · [GitHub](https://github.com/yuturuishi/VideoNet)
-- **XcFaceNet** (face recognition): [Gitee](https://gitee.com/yuturuishi/XcFaceNet) · [GitHub](https://github.com/yuturuishi/XcFaceNet)
-- **PaddleOCR_Plate** (license-plate recognition): [Gitee](https://gitee.com/yuturuishi/PaddleOCR_Plate) · [GitHub](https://github.com/yuturuishi/PaddleOCR_Plate)
+- **AudioNet** (audio classification): [Gitee](https://gitee.com/yuturuishi/AudioNet)
+- **ResNet** (image classification): [Gitee](https://gitee.com/yuturuishi/ResNet)
+- **VideoNet** (video classification): [Gitee](https://gitee.com/yuturuishi/VideoNet)
+- **XcFaceNet** (face recognition): [Gitee](https://gitee.com/yuturuishi/XcFaceNet)
+- **PaddleOCR_Plate** (license-plate recognition): [Gitee](https://gitee.com/yuturuishi/PaddleOCR_Plate)
 
 ## Sample Collection & Annotation
 
